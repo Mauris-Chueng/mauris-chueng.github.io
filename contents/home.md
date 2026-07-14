@@ -1,19 +1,16 @@
 
 
-[![senli1073](https://img.shields.io/badge/senli1073-github-blue?logo=github)](https://github.com/senli1073)
+[![Josel1n-chueng](https://img.shields.io/badge/Josel1n-Chueng-github-blue?logo=github)](https://github.com/Jossel1n-Chueng)
 
-He is an incoming Ph.D. student in the Department of Earth and Planetary Sciences (EPS) at Harvard University.
+He is an incoming Master student in the School of Statistics and Data Sciences at Jilin University of Finance and Economics.
 
 #### Contact
 
-Email: senli[at]fas.harvard.edu
+Email: maurischueng[at]gmail.com
 
 #### Education
-M.E. in Computer Science and Technology,
-China University of Mining and Technology, 2022–2025
-
-B.E. in Data Science and Big Data Technology,
-China University of Mining and Technology, 2018–2022
+B.S. in Statistics,
+Hainan Normal University, 2020–2024
 
 #### Research Interests
-Machine Learning for Seismology; Foundation Model; Observational Seismology; Microseismic Monitoring
+Probability & Statistics; Symplectic Geometry; Mathematical Physics; Algebraic Geometry; Algebraic Topology
