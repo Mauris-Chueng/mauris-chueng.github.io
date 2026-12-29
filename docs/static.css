@@ -1,0 +1,16 @@
+html,body,main{height:auto;overflow:visible;position:static}
+header{position:sticky;top:0;background:var(--paper)}
+.tools,#motion,#signals,.actions button,.diagram,#lattice,.mouse,.counts,#accepted:has(.empty-queue),#change-scene{display:none!important}
+main #home{height:90svh;min-height:320px}
+main .screen,.screen:is(#home,#publications,#contact,#awards) *{opacity:1;visibility:visible;translate:none;pointer-events:auto;animation:none}
+main .screen{position:relative;height:auto;scroll-margin-top:var(--head)}
+#contact{background:#15191b}
+#home .profile{padding-top:3vh}
+#awards .page{grid-template-columns:1fr}
+#papers{display:block;border-top:2px solid}
+#papers [role=tabpanel]:before{display:block;font-weight:bold;margin-top:24px}
+#papers #published:before{content:"Published"}
+#papers #accepted:before{content:"Accepted"}
+#papers #reprinted:before{content:"Manuscripts"}
+nav a:before{display:none}
+@media(max-width:700px){#sky{top:62%}}
